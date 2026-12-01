@@ -1,0 +1,11 @@
+# Project facts
+- Project purpose: <fill in>
+- Stack and versions: <fill in>
+- Install command: <fill in>
+- Development command: <fill in>
+- Build command: <fill in or N/A>
+- Tests: <fill in or N/A>
+- Lint / type check: <fill in or N/A>
+- Deployment target and process: <fill in or N/A>
+- Directory layout: <fill in>
+- Important conventions and known gotchas: <fill in>
